@@ -6,4 +6,57 @@
 
 {% block content %}
   <h1>About Page<h1>
+    </head>
+    <body>
+        <header>
+            <h1>Welcome to My Personal Portfolio</h1>
+            <nav>
+                <a href="#about" style="color: #fff; margin: 0 10px;">About</a>
+                <a href="#projects" style="color: #fff; margin: 0 10px;">Projects</a>
+                <a href="#contact" style="color: #fff; margin: 0 10px;">Contact</a>
+            </nav>
+        </header>
+
+        <!-- Main content of the page -->
+        <section id="about">
+            <h2>About Me</h2>
+            <p>Hello! I'm Robby, a passionate web developer with experience in creating dynamic and responsive websites. 
+                I've loved technology for as long as I can remember, so I'm overjoyed to be sharing some of my work.
+                I'll start by showing off some of my HTML work. </p>
+        </section>
+
+        <!-- Projects section -->
+        <section id="projects">
+            <h2>Projects</h2>
+            <div class="projects">
+                <div class="project">
+                    <h3>Project 1 - Invincible Webpage</h3>
+                    <p>My first real foray into HTML, outside of Microsoft Learn. I made a webpage about my favorite comic book, <em>Invincible</em>. Images and sections are used.</p>
+                    <img src="images/projectone.png" alt="Invincible Webpage" width="650" height="500">
+                </div>
+                <div class="project">
+                    <h3>Project 2 - Letterboxd Reviews of My Favorite Movies</h3>
+                    <p>My second project with HTML is my personal favorite - a website showing my favorite movies and my ranking of them, complete with reviews for each. Tables are used for each movie. 
+                        There are multiple columns for each row, representing the movie poster, review, and rating respectively.</p>
+                    <img src="images/projecttwo.png" alt="Letterboxd Reviews Webpage" width="750" height="500">
+                </div>
+                <div class="project">
+                    <h3>Project 3 - Flight Logs</h3>
+                    <p>My third HTML project was designed to be something similar to Tripadvisor. The buttons and menus are interactive, and the webpage can remember your input.</p>
+                    <img src="images/projectthree.png" alt="Tripadvisor Clone Webpage" width="650" height="100">
+                </div>
+            </div>
+        </section>
+
+        <!-- Email contact section -->
+        <section id="contact">
+            <h2>Contact</h2>
+            <p>If you'd like to get in touch, feel free to email me at <a href="mailto:rdepweg04@gmail.com">at this address</a>.</p>
+            <p>You could also come see me at 23 St. Ave., but make sure to call me first <a href="tel:+15552343459">at this number</a>.</p>
+        </section>
+
+        <footer>
+            <p>&copy; 2025 Robert Depweg. All rights reserved.</p>
+        </footer>
+    </body>
 {% endblock content %}
