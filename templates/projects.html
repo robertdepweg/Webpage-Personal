@@ -1,0 +1,35 @@
+<!-- Name: Robert Depweg -->
+<!-- Class: CIS 218 -->
+<!-- Date: 2025-9-15 -->
+
+{% extends "base.html" %}
+{% load static %} /* For loading images */
+
+{% block title %}Projects{% endblock title %}
+
+{% block content %}
+    <!-- Projects section -->
+    <h1><i>Projects</i></h1>
+        <h3>My Projects</h3>
+        <section id="projects">
+            <div class="projects">
+                <div class="project">
+                    <h3>Project 1 - Invincible Webpage</h3>
+                    <p>My first real foray into HTML, outside of Microsoft Learn. I made a webpage about my favorite comic book, <em>Invincible</em>. Images and sections are used.</p>
+                    <img src="./static/projectone.png" alt="Invincible Webpage" width="650" height="500">
+                </div>
+                <div class="project">
+                    <h3>Project 2 - Letterboxd Reviews of My Favorite Movies</h3>
+                    <p>My second project with HTML is my personal favorite - a website showing my favorite movies and my ranking of them, complete with reviews for each. Tables are used for each movie. 
+                        There are multiple columns for each row, representing the movie poster, review, and rating respectively.</p>
+                    <img src="./static/projecttwo.png" alt="Letterboxd Reviews Webpage" width="850" height="500">
+                </div>
+                <div class="project">
+                    <h3>Project 3 - Flight Logs</h3>
+                    <p>My third HTML project was designed to be something similar to Tripadvisor. The buttons and menus are interactive, and the webpage can remember your input.</p>
+                    <img src="./static/projectthree.png" alt="Tripadvisor" width="750" height="100">
+                    <p></p>
+                </div>
+            </div>
+        </section>
+{% endblock content %}

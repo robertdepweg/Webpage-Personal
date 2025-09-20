@@ -28,25 +28,48 @@ class HomePageTest(SimpleTestCase):
         response = self.client.get(reverse('home'))
         self.assertContains(response, "<h1>Homepage</h1>")
 
-class AboutPageTest(SimpleTestCase):
-    """Tests for the about page"""
+class ContactPageTest(SimpleTestCase):
+    """Tests for the contact page"""
 
     def test_url_exists_at_correct_location(self):
         """Test URL exists at correct location"""
-        response = self.client.get('/about/')
+        response = self.client.get('/contact/')
         self.assertEqual(response.status_code, 200)
 
     def test_url_available_by_name(self):
         """Test URL available by name"""
-        response = self.client.get(reverse('about'))
+        response = self.client.get(reverse('contact'))
         self.assertEqual(response.status_code, 200)
 
     def test_template_name_correct(self):
         """Test template name correct"""
-        response = self.client.get(reverse('about'))
-        self.assertTemplateUsed(response, 'about.html')
+        response = self.client.get(reverse('contact'))
+        self.assertTemplateUsed(response, 'contact.html')
 
     def test_template_content(self):
         """Test template content"""
-        response = self.client.get(reverse('about'))
-        self.assertContains(response, '<h1>About Page</h1>')
+        response = self.client.get(reverse('contact'))
+        self.assertContains(response, '<h1>Contact Page</h1>')
+
+class ProjectsPageTest(SimpleTestCase):
+    """Tests for the projects page"""
+
+    def test_url_exists_at_correct_location(self):
+        """Test URL exists at correct location"""
+        response = self.client.get('/projects/')
+        self.assertEqual(response.status_code, 200)
+
+    def test_url_available_by_name(self):
+        """Test URL available by name"""
+        response = self.client.get(reverse('projects'))
+        self.assertEqual(response.status_code, 200)
+
+    def test_template_name_correct(self):
+        """Test template name correct"""
+        response = self.client.get(reverse('projects'))
+        self.assertTemplateUsed(response, 'projects.html')
+
+    def test_template_content(self):
+        """Test template content"""
+        response = self.client.get(reverse('projects'))
+        self.assertContains(response, '<h1>Projects Page</h1>')

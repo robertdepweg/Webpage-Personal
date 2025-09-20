@@ -21,8 +21,12 @@ class HomePageView(TemplateView):
 
     template_name = "home.html"
 
+class ProjectsPageView(TemplateView):
+    """Projects Page View"""
 
-class AboutPageView(TemplateView):
-    """About Page View"""
+    template_name = "projects.html"
 
-    template_name = "about.html"
+class ContactPageView(TemplateView):
+    """Contact Page View"""
+
+    template_name = "contact.html"

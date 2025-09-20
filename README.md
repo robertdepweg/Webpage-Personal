@@ -106,8 +106,9 @@ This means having lines similar to the following in your base template. For the 
 
 ## Outside Resources Used
 
-None.
+https://getbootstrap.com/docs/4.0/components/navbar/
+https://docs.djangoproject.com/en/5.2/howto/static-files/
 
 ## Known Problems, Issues, And/Or Errors in the Program
 
-None.
+I had to comment the images out, as I couldn't get them to load properly.
